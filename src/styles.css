@@ -1,1 +1,268 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600;700&display=swap');
+
+:root {
+  --bg-dark: #050b14;
+  --bg-card: #0a1628;
+  --bg-card2: #0d1f3c;
+  --accent-cyan: #00f5ff;
+  --accent-purple: #9b59b6;
+  --accent-green: #00ff88;
+  --accent-red: #ff3366;
+  --accent-yellow: #ffd700;
+  --text-main: #e0f0ff;
+  --text-muted: #607d8b;
+  --border: #1a3a5c;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: 'Exo 2', sans-serif;
+  font-size: 1.05rem;
+  min-height: 100vh;
+  background-image:
+    radial-gradient(ellipse at 10% 50%, rgba(0, 245, 255, 0.05) 0%, transparent 50%),
+    radial-gradient(ellipse at 90% 10%, rgba(155, 89, 182, 0.07) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 90%, rgba(0, 255, 136, 0.03) 0%, transparent 50%);
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-dark); }
+::-webkit-scrollbar-thumb { background: var(--accent-cyan); border-radius: 3px; }
+
+/* CARD */
+.card {
+  background: var(--bg-card) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 0 30px rgba(0, 245, 255, 0.07), 0 4px 20px rgba(0,0,0,0.5) !important;
+}
+
+.card-header {
+  background: var(--bg-card2) !important;
+  border-bottom: 1px solid var(--border) !important;
+  border-radius: 12px 12px 0 0 !important;
+  padding: 1rem 1.5rem !important;
+}
+
+.card-footer {
+  background: var(--bg-card2) !important;
+  border-top: 1px solid var(--border) !important;
+  border-radius: 0 0 12px 12px !important;
+}
+
+/* TABLE */
+.table {
+  color: var(--text-main) !important;
+  border-color: var(--border) !important;
+}
+
+.table-dark th {
+  background: #061022 !important;
+  color: var(--accent-cyan) !important;
+  font-family: 'Share Tech Mono', monospace;
+  letter-spacing: 2px;
+  border-color: var(--border) !important;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  padding: 1rem !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+  background-color: rgba(0, 245, 255, 0.02) !important;
+  color: var(--text-main) !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(even) > * {
+  background-color: rgba(255, 255, 255, 0.02) !important;
+  color: var(--text-main) !important;
+}
+
+.table-hover > tbody > tr:hover > * {
+  background-color: rgba(0, 245, 255, 0.07) !important;
+  color: #e0f0ff !important;
+  transition: all 0.2s ease;
+}
+
+.table > tbody > tr > td {
+  border-color: var(--border) !important;
+  padding: 0.85rem 1rem !important;
+  vertical-align: middle;
+  background-color: transparent;
+}
+
+.table-bordered > :not(caption) > * > * {
+  border-color: var(--border) !important;
+}
+
+.table-secondary {
+  background-color: #061022 !important;
+  color: var(--accent-cyan) !important;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* FORMS */
+.form-control, .form-select {
+  background-color: #061022 !important;
+  border: 1px solid var(--border) !important;
+  color: var(--text-main) !important;
+  border-radius: 6px !important;
+  font-family: 'Exo 2', sans-serif;
+  padding: 0.6rem 1rem !important;
+  transition: all 0.2s ease;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--accent-cyan) !important;
+  box-shadow: 0 0 0 3px rgba(0, 245, 255, 0.12) !important;
+  color: #fff !important;
+}
+
+.form-control::placeholder { color: var(--text-muted) !important; }
+
+.form-label {
+  color: var(--accent-cyan) !important;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.78rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 0.4rem !important;
+}
+
+/* BUTTONS */
+.btn {
+  font-family: 'Share Tech Mono', monospace;
+  letter-spacing: 1px;
+  border-radius: 6px !important;
+  transition: all 0.2s ease !important;
+  font-size: 0.85rem !important;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #0055aa, #9b59b6) !important;
+  border: none !important;
+  color: #fff !important;
+}
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 16px rgba(155, 89, 182, 0.6) !important;
+  color: #fff !important;
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #007a3d, #00ff88) !important;
+  border: none !important;
+  color: #000 !important;
+}
+.btn-success:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 16px rgba(0, 255, 136, 0.5) !important;
+  color: #000 !important;
+}
+
+.btn-danger {
+  background: linear-gradient(135deg, #7a0022, #ff3366) !important;
+  border: none !important;
+  color: #fff !important;
+}
+.btn-danger:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 16px rgba(255, 51, 102, 0.5) !important;
+  color: #fff !important;
+}
+
+.btn-warning {
+  background: linear-gradient(135deg, #b8860b, #ffd700) !important;
+  border: none !important;
+  color: #000 !important;
+}
+.btn-warning:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 16px rgba(255, 215, 0, 0.5) !important;
+  color: #000 !important;
+}
+
+.btn-secondary {
+  background: #0d1f3c !important;
+  border: 1px solid var(--border) !important;
+  color: var(--text-main) !important;
+}
+.btn-secondary:hover {
+  background: #1a3a5c !important;
+  color: var(--accent-cyan) !important;
+  transform: translateY(-1px);
+}
+
+.btn-info {
+  background: linear-gradient(135deg, #006080, #00f5ff) !important;
+  border: none !important;
+  color: #000 !important;
+}
+.btn-info:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 16px rgba(0, 245, 255, 0.5) !important;
+  color: #000 !important;
+}
+
+/* BADGES */
+.badge {
+  font-family: 'Share Tech Mono', monospace;
+  letter-spacing: 1px;
+  padding: 0.4em 0.75em !important;
+  border-radius: 4px !important;
+  font-size: 0.78rem !important;
+}
+
+/* NAV TABS */
+.nav-tabs {
+  border-bottom: 1px solid var(--border) !important;
+}
+
+.nav-tabs .nav-link {
+  color: var(--text-muted) !important;
+  border: 1px solid transparent !important;
+  font-family: 'Share Tech Mono', monospace;
+  letter-spacing: 1px;
+  font-size: 0.85rem;
+  transition: all 0.2s ease;
+}
+
+.nav-tabs .nav-link:hover {
+  color: var(--accent-cyan) !important;
+  border-color: var(--border) !important;
+}
+
+.nav-tabs .nav-link.active {
+  background: var(--bg-dark) !important;
+  border-color: var(--border) var(--border) var(--bg-dark) !important;
+  color: var(--accent-cyan) !important;
+}
+
+/* ALERTS */
+.alert-danger {
+  background: rgba(255, 51, 102, 0.1) !important;
+  border: 1px solid var(--accent-red) !important;
+  color: #ff8fab !important;
+  border-radius: 8px !important;
+}
+
+.alert-warning {
+  background: rgba(255, 215, 0, 0.08) !important;
+  border: 1px solid var(--accent-yellow) !important;
+  color: var(--accent-yellow) !important;
+  border-radius: 8px !important;
+}
+
+h2, h4 {
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 2px;
+}
+
+.container {
+  padding-bottom: 3rem;
+}
