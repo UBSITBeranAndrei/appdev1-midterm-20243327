@@ -1,4 +1,49 @@
-<div class="d-flex justify-content-between align-items-center mb-4">
+<!-- STATS DASHBOARD -->
+<div class="row g-3 mb-4">
+    <div class="col-6 col-md-3">
+      <div class="card text-center p-3" style="border-color: #00f5ff !important;">
+        <div style="font-family: 'Orbitron', sans-serif; font-size: 2rem; color: #00f5ff; font-weight: 900;">
+          {{ total() }}
+        </div>
+        <div style="font-family: 'Share Tech Mono', monospace; font-size: 0.75rem; color: #607d8b; letter-spacing: 2px; text-transform: uppercase;">
+          Total Tasks
+        </div>
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="card text-center p-3" style="border-color: #ffd700 !important;">
+        <div style="font-family: 'Orbitron', sans-serif; font-size: 2rem; color: #ffd700; font-weight: 900;">
+          {{ pending() }}
+        </div>
+        <div style="font-family: 'Share Tech Mono', monospace; font-size: 0.75rem; color: #607d8b; letter-spacing: 2px; text-transform: uppercase;">
+          Pending
+        </div>
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="card text-center p-3" style="border-color: #9b59b6 !important;">
+        <div style="font-family: 'Orbitron', sans-serif; font-size: 2rem; color: #9b59b6; font-weight: 900;">
+          {{ inProgress() }}
+        </div>
+        <div style="font-family: 'Share Tech Mono', monospace; font-size: 0.75rem; color: #607d8b; letter-spacing: 2px; text-transform: uppercase;">
+          In Progress
+        </div>
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="card text-center p-3" style="border-color: #00ff88 !important;">
+        <div style="font-family: 'Orbitron', sans-serif; font-size: 2rem; color: #00ff88; font-weight: 900;">
+          {{ completed() }}
+        </div>
+        <div style="font-family: 'Share Tech Mono', monospace; font-size: 0.75rem; color: #607d8b; letter-spacing: 2px; text-transform: uppercase;">
+          Completed
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- HEADER -->
+  <div class="d-flex justify-content-between align-items-center mb-4">
     <div>
       <h2 class="mb-0" style="color: #00f5ff; font-size: 1.5rem;">TASK REGISTRY</h2>
       <small style="color: #607d8b; font-family: 'Share Tech Mono', monospace; font-size: 0.78rem;">
@@ -8,6 +53,7 @@
     <a routerLink="/tasks/new" class="btn btn-primary">+ NEW TASK</a>
   </div>
   
+  <!-- TABLE -->
   <div class="table-responsive">
     <table class="table table-striped table-hover align-middle">
       <thead class="table-dark">

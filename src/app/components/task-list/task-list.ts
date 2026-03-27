@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, computed } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { TaskService } from '../../services/task';
 
@@ -12,6 +12,11 @@ import { TaskService } from '../../services/task';
 export class TaskList {
   taskService = inject(TaskService);
   tasks = this.taskService.getTasks();
+
+  total = computed(() => this.tasks().length);
+  pending = computed(() => this.tasks().filter(t => t.status === 'Pending').length);
+  inProgress = computed(() => this.tasks().filter(t => t.status === 'In Progress').length);
+  completed = computed(() => this.tasks().filter(t => t.status === 'Completed').length);
 
   delete(id: number) {
     if (confirm('Are you sure you want to delete this task?')) {
