@@ -1,0 +1,32 @@
+@if (task) {
+    <table class="table table-bordered">
+      <tbody>
+        <tr>
+          <th class="table-secondary" style="width: 30%">Title</th>
+          <td>{{ task.title }}</td>
+        </tr>
+        <tr>
+          <th class="table-secondary">Description</th>
+          <td>{{ task.description }}</td>
+        </tr>
+        <tr>
+          <th class="table-secondary">Due Date</th>
+          <td>{{ task.dueDate }}</td>
+        </tr>
+        <tr>
+          <th class="table-secondary">Status</th>
+          <td>{{ task.status }}</td>
+        </tr>
+        <tr>
+          <th class="table-secondary">Priority</th>
+          <td>{{ task.priority }}</td>
+        </tr>
+        <tr>
+          <th class="table-secondary">Created At</th>
+          <td>{{ task.createdAt }}</td>
+        </tr>
+      </tbody>
+    </table>
+  } @else {
+    <div class="alert alert-warning">No task data found.</div>
+  }
